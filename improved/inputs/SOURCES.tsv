@@ -1,0 +1,3 @@
+file	address	date	sha256	note
+refpop_ENT_2009-2025.xlsx	https://circabc.europa.eu/d/d/workspace/SpacesStore/30b07a98-c721-4bd5-ad4b-8c37ccaef8e0/refpop.xlsx	2026-12-23	0ae8b4a471ef573a625ae0ded283dbc35e88b85b4a3d340aa39ae30a04941977	Eurostat, "Metadata reference population ENT survey 2009-2025.xlsx", modified 2025-12-11; linked from the survey metadata page (annex "Metadata reference population of enterprises")
+isoc_e_aits.tsv.gz	https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/isoc_e_aits?format=TSV&compressed=true	2026-12-22	887bfabb88a3e2f2923c9090ed5ae16e96064f8c2796c5c137baf4792104ab35	Eurostat table isoc_e_aits, copy of 22 December 2026

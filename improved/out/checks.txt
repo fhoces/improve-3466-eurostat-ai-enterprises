@@ -1,0 +1,52 @@
+A. MAIN OUTPUT: all enterprises with 10 or more, survey of 2026, counts of the default year
+computed 32.322 | published 32.5 | gap -0.5 percent | counts of 2025
+  within 4 percent: passed
+  plain average of the 27 countries, no counts: 33.21, within 4 percent: yes, so the band cannot decide
+  rounds to the published digit (the rule that decides): FAILED
+  rounding of the country shares moves the EU share by at most 0.05: from 32.272 to 32.372, so it cannot explain the gap
+
+B. EARLIER SURVEYS, counts of the same year
+2021 GE10    computed 7.671 | published 7.6 | FAILED; inside the rounding of the country shares
+2021 10-49   computed 6.114 | published 6.1 | passed
+2021 50-249  computed 12.556 | published 12.6 | passed
+2021 GE250   computed 28.409 | published 28.4 | passed
+2023 GE10    computed 8.071 | published 8.1 | passed
+2023 10-49   computed 6.415 | published 6.4 | passed
+2023 50-249  computed 13.076 | published 13.1 | passed
+2023 GE250   computed 30.482 | published 30.5 | passed
+2024 GE10    computed 13.490 | published 13.5 | passed
+2024 10-49   computed 11.205 | published 11.2 | passed
+2024 50-249  computed 20.958 | published 21.0 | passed
+2024 GE250   computed 41.172 | published 41.2 | passed
+2025 GE10    computed 19.957 | published 19.9 | FAILED; inside the rounding of the country shares
+2025 10-49   computed 17.001 | published 17.0 | passed
+2025 50-249  computed 30.366 | published 30.4 | passed
+2025 GE250   computed 55.035 | published 55.0 | passed
+round to the published digit: 14 of 16. The plain average: 2 of 16 (12 of 16 within 4 percent)
+
+C. SIZE GROUPS, survey of 2026, counts of the default year
+10-49   computed 28.638 | published 28.8 | FAILED | countries left out: none
+50-249  computed 46.790 | published 46.4 | FAILED | countries left out: PT
+GE250   computed 70.816 | published 70.8 | passed | countries left out: none
+
+D. NUMBER OF ENTERPRISES (the article: 1.55 million; about 83, 14 and 3 percent small, medium and large)
+counts of 2024: 1.547 million; 82.9, 14.2, 2.9 percent
+counts of 2025: 1.528 million; 83.3, 13.8, 2.9 percent
+
+E. BELGIUM BY SUBTRACTION (thousand enterprises with 10 or more; last count printed in the file: 28.9 in 2016)
+2021: 30.0; sum of the three size groups 30.0; blank in the file: BE
+2023: 28.4; sum of the three size groups 28.4; blank in the file: BE
+2024: 27.9; sum of the three size groups 27.9; blank in the file: BE
+2025: 28.7; sum of the three size groups 28.7; blank in the file: BE
+
+F. DIAGNOSTIC ONLY: the main output with counts of other years. None of these is the result.
+counts of 2021: 32.682, German enterprises 362.4 thousand
+counts of 2022: 32.686, German enterprises 354.8 thousand
+counts of 2023: 32.599, German enterprises 359.9 thousand
+counts of 2024: 32.539, German enterprises 360.9 thousand
+counts of 2025: 32.322, German enterprises 324.0 thousand
+
+G. DIAGNOSTIC ONLY: the coverage of the two files. Repair of motor vehicles is in the counts (NACE Rev. 2, division 45, with
+the trade in motor vehicles) and outside the coverage of the 2026 survey (NACE Rev. 2.1, group 95.3).
+division 45, counts of 2025: 46.6 thousand enterprises; no count printed for BE,FI,IT,LT, given the rest of the EU total in proportion to size
+main output with all of division 45 taken out of the counts of 2025: 32.306
