@@ -12,8 +12,8 @@
 | Study | Use of artificial intelligence in enterprises |
 | Authors | Eurostat, 2026 |
 | Version used | Statistics Explained article, December 2026 edition, https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises&oldid=726996 |
-| Census score before | 4 of 7: data private (the survey answers stay with the national statistical offices); code not published |
-| Census score after | 5 of 7: the code runs, and its result does not match the published number; mark "our code; country shares as published; counts of the 2025 survey" |
+| Census score before | 3 of 6: data private (the survey answers stay with the national statistical offices); code not published |
+| Census score after | 4 of 6: the code runs, and its result does not match the published number; mark "our code; country shares as published; counts of the 2025 survey" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6 (searches, plan, code and checks), under the census project's improvement protocol |
 | Cost | 2.61 dollars at API list prices: 1.21 for the searches, the code and its checks and 1.40 for the second check and this repository |
@@ -120,7 +120,7 @@ python3 -I code/01_eu_share.py --counts-file inputs/<new file>
 python3 -I code/02_checks.py inputs/<new file>
 ```
 
-If the result then rounds to the published 32.5, the score becomes 7 of 7 (the project lead's ruling of 23 December 2026).
+If the result then rounds to the published 32.5, the score becomes 6 of 6 (the project lead's ruling of 23 December 2026).
 
 ## 9. Files
 - `IMPROVEMENT-REPORT.md`: this report. `README.md`: where to get the original materials.
