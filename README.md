@@ -4,6 +4,8 @@ Statistics Explained article, December 2026 edition.
 
 **What was improved, and how it was checked: see the report, [IMPROVEMENT-REPORT.md](IMPROVEMENT-REPORT.md).**
 
+**Level since 29 December 2026: 6 of 6.** The census project's match rule changed that day to within 10 percent of the printed number, with no rounding condition; see the note of that date at the end of the report. 29 December 2026: level 4 to 6, match rule changed to within 10 percent of the printed number (was 4 percent and rounding).
+
 This repository holds one improvement made by the census of quantitative analyses of AI and the US economy: Python code, written by the
 census project from Eurostat's documentation, that computes the EU share of enterprises using AI from the published country shares and the
 number of enterprises in each country. The 2026 result misses: 32.32 percent against 32.5 published. Everything is in `improved/`. It holds

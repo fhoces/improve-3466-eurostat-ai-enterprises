@@ -13,7 +13,7 @@
 | Authors | Eurostat, 2026 |
 | Version used | Statistics Explained article, December 2026 edition, https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises&oldid=726996 |
 | Census score before | 3 of 6: data private (the survey answers stay with the national statistical offices); code not published |
-| Census score after | 4 of 6: the code runs, and its result does not match the published number; mark "our code; country shares as published; counts of the 2025 survey" |
+| Census score after | 6 of 6 since 29 December 2026 (matches, from raw data), under the match rule of that date: within 10 percent of the printed number (note of 29 December 2026 below). Before: 4 of 6: the code runs, and its result does not match the published number; mark "our code; country shares as published; counts of the 2025 survey" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6 (searches, plan, code and checks), under the census project's improvement protocol |
 | Cost | 2.61 dollars at API list prices: 1.21 for the searches, the code and its checks and 1.40 for the second check and this repository |
@@ -126,3 +126,9 @@ If the result then rounds to the published 32.5, the score becomes 6 of 6 (the p
 - `IMPROVEMENT-REPORT.md`: this report. `README.md`: where to get the original materials.
 - `improved/`, the files of this work: `README.md`; `code/`, the two scripts; `tests/`, the test; `out/`, the results (`eu_share.tsv`), the checks
   (`checks.txt`) and the choices (`choices.tsv`); `inputs/SOURCES.tsv`, the data list.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. This report was written under the earlier rule (within 4 percent, and in some cases rounding to the printed digits). Nothing in the code or the outputs changed. 32.32 against 32.5 is 0.6 percent below: a match, with the counts of enterprises of 2025 because those of 2026 are not posted. A known wrong method, a plain average of the countries (33.2), also falls within 10 percent. The project lead chose that a known wrong version inside the threshold does not make a match a miss; it is said beside the result, as here. Published shares of a statistical agency count as raw data in the census, so the level is 6 of 6.
+
+29 December 2026: level 4 to 6, match rule changed to within 10 percent of the printed number (was 4 percent and rounding).
